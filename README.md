@@ -1,6 +1,6 @@
 # Hi there, I'm Sai Harshitha Chidagani 👋
 
-I'm an **Information Systems / Informatics** graduate student at **University College Dublin (UCD)** focused on **Data Analytics, SQL, and Data Governance**. I enjoy transforming messy, real-world datasets into clear business insights, designing clean relational schemas, and building privacy-compliant data pipelines.
+**I'm a Business Analyst based in Dublin and a graduate of University College Dublin's MSc in Information Systems**. I enjoy transforming messy, real-world datasets into clear business insights, designing clean relational schemas, and building privacy-compliant data pipelines.
 
 ---
 
